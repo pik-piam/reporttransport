@@ -6,9 +6,9 @@ tot <- "Stock|Transport|Pass|Road|LDV|Four Wheelers"
 items <- c("Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car",
            "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV",
            "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Van",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Medium|Compact Car",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Medium|Midsize Car",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Medium|Lower Medium Car",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Medium|Upper Medium Car",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car",
            "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Mini Car"
            )
 showAreaAndBarPlots(data, items, tot, orderVars = "user")
@@ -21,9 +21,9 @@ tot <- "Sales|Transport|Pass|Road|LDV|Four Wheelers"
 items <- c("Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car",
            "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV",
            "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Van",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Medium|Compact Car",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Medium|Midsize Car",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Medium|Lower Medium Car",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Medium|Upper Medium Car",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car",
            "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Mini Car"
            )
 showAreaAndBarPlots(data, items, tot, orderVars = "user")
@@ -54,26 +54,26 @@ showAreaAndBarPlots(data, items, tot, orderVars = "user")
 showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
 ```
 
-## LDV Stock by technology - Subcompact Car
+## LDV Stock by technology - Small Car
 ```{r}
-tot <- "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car"
-items <- c("Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|BEV",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|FCEV",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|Hybrid electric",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|Liquids",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|Gases")
+tot <- "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car"
+items <- c("Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|BEV",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|FCEV",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|Hybrid electric",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|Liquids",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|Gases")
 showAreaAndBarPlots(data, items, tot, orderVars = "user")
 showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
 ```
 
-## LDV Sales by technology - Subcompact Car
+## LDV Sales by technology - Small Car
 ```{r}
-tot <- "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car"
-items <- c("Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|BEV",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|FCEV",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|Hybrid electric",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|Liquids",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Subcompact Car|Gases")
+tot <- "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car"
+items <- c("Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|BEV",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|FCEV",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|Hybrid electric",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|Liquids",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car|Gases")
 showAreaAndBarPlots(data, items, tot, orderVars = "user")
 showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
 ```
