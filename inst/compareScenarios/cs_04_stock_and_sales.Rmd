@@ -3,11 +3,10 @@
 ## LDV 4W Stock by vehicle size
 ```{r}
 tot <- "Stock|Transport|Pass|Road|LDV|Four Wheelers"
-items <- c("Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Van",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Medium|Lower Medium Car",
+items <- c("Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car",
            "Stock|Transport|Pass|Road|LDV|Four Wheelers|Medium|Upper Medium Car",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Medium|Lower Medium Car",
            "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car",
            "Stock|Transport|Pass|Road|LDV|Four Wheelers|Small|Mini Car"
            )
@@ -18,11 +17,10 @@ showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
 ## LDV 4W Sales by vehicle size
 ```{r}
 tot <- "Sales|Transport|Pass|Road|LDV|Four Wheelers"
-items <- c("Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Van",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Medium|Lower Medium Car",
+items <- c("Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car",
            "Sales|Transport|Pass|Road|LDV|Four Wheelers|Medium|Upper Medium Car",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Medium|Lower Medium Car",
            "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Small Car",
            "Sales|Transport|Pass|Road|LDV|Four Wheelers|Small|Mini Car"
            )
@@ -78,26 +76,50 @@ showAreaAndBarPlots(data, items, tot, orderVars = "user")
 showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
 ```
 
-## LDV Stock by technology - Large Car and SUV
+## LDV Stock by technology - Large Car
 ```{r}
-tot <- "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV"
-items <- c("Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|BEV",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|FCEV",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|Hybrid electric",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|Liquids",
-           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|Gases")
+tot <- "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car"
+items <- c("Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|BEV",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|FCEV",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|Hybrid electric",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|Liquids",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|Gases")
 showAreaAndBarPlots(data, items, tot, orderVars = "user")
 showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
 ```
 
-## LDV Sales by technology - Large Car and SUV
+## LDV Sales by technology - Large Car
 ```{r}
-tot <- "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV"
-items <- c("Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|BEV",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|FCEV",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|Hybrid electric",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|Liquids",
-           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car and SUV|Gases")
+tot <- "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car"
+items <- c("Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|BEV",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|FCEV",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|Hybrid electric",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|Liquids",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Large Car|Gases")
+showAreaAndBarPlots(data, items, tot, orderVars = "user")
+showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
+```
+
+## LDV Stock by technology - Light Truck and SUV
+```{r}
+tot <- "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV"
+items <- c("Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|BEV",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|FCEV",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|Hybrid electric",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|Liquids",
+           "Stock|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|Gases")
+showAreaAndBarPlots(data, items, tot, orderVars = "user")
+showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
+```
+
+## LDV Sales by technology - Light Truck and SUV
+```{r}
+tot <- "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV"
+items <- c("Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|BEV",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|FCEV",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|Hybrid electric",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|Liquids",
+           "Sales|Transport|Pass|Road|LDV|Four Wheelers|Large|Light Truck and SUV|Gases")
 showAreaAndBarPlots(data, items, tot, orderVars = "user")
 showAreaAndBarPlots(data, items, tot, fill = TRUE, orderVars = "user")
 ```
